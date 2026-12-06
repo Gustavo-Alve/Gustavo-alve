@@ -3,7 +3,7 @@
 ---
 
 ## 🚀 Sobre mim
-- 📈 Estudando **Ruby - Ruby on rails**
+- 📈 Estudando *PHP, Docker e IA**
 - 🧠 Sempre buscando evoluir e aprender novas ferramentas
 - 🌍 Idiomas: Inglês - Avançado
 - 😄 Pronomes: **Ele / Dele**
